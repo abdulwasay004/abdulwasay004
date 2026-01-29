@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on Information Retrieval and ML<br>I like to work with Gen AI, Agentic AI and cloud<br>
+I'm currently working on Information Retrieval and ML alongside learning the trend in the industry of cyber-security and IOT<br>I like to work with Gen AI, Agentic AI and cloud<br>
 
 
 ## 🌐 Socials:
